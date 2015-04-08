@@ -15,7 +15,7 @@ unit_price_discount|number|||No
 price|number|||Yes
 force_add|boolean|false||No
 
-** *If product_id has a value exact_product_id is required also. If product_id and exact_product_id are empty, a full_sku value is required **
+*If product_id has a value exact_product_id is required also. If product_id and exact_product_id are empty, a full_sku value is required
 
 #### Example Object
 
