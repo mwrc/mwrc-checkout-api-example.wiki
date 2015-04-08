@@ -1,8 +1,8 @@
 #Email Object
 
-name|type|description
----|---|---
-email|string|customer's email address
+name|type|description|required
+---|---|---|---
+email|string|customer's email address|Yes
 
 ### JSON Object
 
