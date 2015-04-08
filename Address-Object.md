@@ -4,7 +4,7 @@
 Customer's address. This address object can be used for both shipping and billing address objects.
 
 ####Attributes
-name|type|description|Required
+Name|Type|Description|Required
 ---|---|---|---
 first_name|string|Customers first name|Yes
 last_name|string|The phone numbers area code|Yes
