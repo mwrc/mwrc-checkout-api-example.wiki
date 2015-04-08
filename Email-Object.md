@@ -1,6 +1,6 @@
 #Email Object
 
-name|type|description|required
+Name|Type|Description|Required
 ---|---|---|---
 email|string|customer's email address|Yes
 
