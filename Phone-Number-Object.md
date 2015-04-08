@@ -4,7 +4,7 @@
 Customer's phone number
 
 ####Attributes
-name|type|description|required
+Name|Type|Description|Required
 ---|---|---|---
 country_code|string|The phone numbers country code|Yes
 area_code|string|The phone numbers area code|Yes
