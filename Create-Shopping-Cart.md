@@ -12,10 +12,10 @@
 ####Post Attributes
 Name|Type|Description|Required
 ---|---|---|---
-email|`Object`|[email object]|Yes
-phone|`Object`|[phone object]|Yes
-shipping|`Object`|[address object]|Yes
-items|`Array`|An array of [item objects]|Yes
+email|`Object`|[email object](/mwrc/mwrc-checkout-api/wiki/Email-Object)|Yes
+phone|`Object`|[phone object](/mwrc/mwrc-checkout-api/wiki/Phone-Number-Object)|Yes
+shipping|`Object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|Yes
+items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Object)|Yes
 
 ####Post Data
 ```javascript
