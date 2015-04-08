@@ -1,7 +1,7 @@
-#Shipping Object
+#Address Object
 
 ####Description
-Customer's shipping address
+Customer's address. This address object can be used for both shipping and billing address objects.
 
 ####Attributes
 name|type|description|Required
