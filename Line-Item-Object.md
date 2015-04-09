@@ -27,6 +27,7 @@ configs|object|An object with a key of config name and value of config value
 extra_summary|string|Misc. summary text
 extra_cart|string|Not currently supported
 image|string|Relative path to the products image
+image_absolute|string|Fully qualified URI to the product image
 full_sku|string|The products full_sku
 
 #### Example Object
@@ -55,6 +56,7 @@ full_sku|string|The products full_sku
     "extra_summary": "",
     "extra_cart": "",
     "image": "/images/dyn/sitemin_file.php?table=product_images&primary=product_image_id&value=189340&field=image&filename=alpineStickS_small.jpg",
+    "image_absolute": "http://rei1071.devel2.mwrc.net/images/dyn/sitemin_file.php?table=product_images&primary=product_image_id&value=208831&field=image&filename=T6322274_thumb1.jpg",
     "full_sku": "6376705-120"
 }
 ```
