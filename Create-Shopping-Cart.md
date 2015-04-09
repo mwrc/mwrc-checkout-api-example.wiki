@@ -83,7 +83,7 @@ session_code|string|MWRC session code created to maintain persistence. This code
 secure_session_code|string|MWRC secure session code created, is required to submit the subsequent place order API request.
 order_details|object|Order details object 
 shipping_options|array|An array of shipping option objects
-customer_info|object|Customer information object
+customer_info|object|[Customer information object] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
 
 #### Response JSON Body
 ```javascript
