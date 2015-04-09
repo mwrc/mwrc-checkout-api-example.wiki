@@ -9,6 +9,9 @@
 ####Request
 `curl http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=create`
 
+####Cookies
+`mwrc_session_code_1_1` - Optional
+
 ####Post Attributes
 Name|Type|Description|Required
 ---|---|---|---
