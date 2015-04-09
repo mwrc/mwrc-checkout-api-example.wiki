@@ -17,7 +17,7 @@ phone|`Object`|[phone object](/mwrc/mwrc-checkout-api/wiki/Phone-Number-Object)|
 shipping|`Object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|Yes
 items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Object)|Yes
 
-####Post Data Example - JSON Format
+####Request Body Example
 ```javascript
 {
     "email": {
