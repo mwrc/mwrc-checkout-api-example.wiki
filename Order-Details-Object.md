@@ -120,9 +120,9 @@ remaining_orderable_qty|object|An object with a key of product_id and values of 
         "residential_address": 1,
         "signature_required": 0
     },
-    "item_quantity": 6,
+    "item_quantity": 3,
     "item_quantity_by_licensee": {
-        "294927": 5
+        "294927": 3
     },
     "remaining_orderable_qty": {
         "51189": "101",
