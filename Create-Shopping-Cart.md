@@ -81,9 +81,9 @@ success|number|status value indicating status of the request 1 or 0
 session_order_id|number|The is the MWRC order id that was created for this shopping cart. This should not be displayed to the customer until the order is completed.
 session_code|string|MWRC session code created to maintain persistence. This code should be stored locally and sent with future API requests
 secure_session_code|string|MWRC secure session code created, is required to submit the subsequent place order API request.
-order_details|object|Order details object 
-shipping_options|array|An array of [shipping option objects] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
-customer_info|object|[Customer information object] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
+order_details|object|[Order-Details object](/mwrc/mwrc-checkout-api/wiki/Order-Details-Object) 
+shipping_options|array|An array of [Shipping-Option objects] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
+customer_info|object|[Customer-Info object] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
 
 #### Response JSON Body
 ```javascript
