@@ -1,3 +1,19 @@
+#Shipping Option Object
+
+####Description
+The shipping options available for a given order. These objects are returned in an array in the [create cart] () response.
+
+####Attributes
+Name|Type|Description
+---|---|---|---
+shipping_method_group_id|number|The internal shipping method group identifier used by MWRC
+shipping_method_id|number|The internal shipping method identifier used by MWRC
+raw_value|number|The shipping amount for this shipping option without formatting
+shipping_method_group_name|string|The description for the shipping option
+shipping_amount|string|The shipping amount for this shipping option with formatting
+misc_notes|string|Misc. notes
+
+#### Example Object
 ```
 {
     "shipping_method_group_id": 21,
