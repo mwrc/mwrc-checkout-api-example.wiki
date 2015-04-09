@@ -9,8 +9,8 @@ Name|Type|Description
 licensee_ship_from|object|This is an object that has a key of the licensee id, the value is the licensee's city and state.
 licensee_ship_amount|object|This is an object where the key is the licensee's id and the value is an object containing the shipping amounts for that specific licensee.
 order_prompt_groups|object|Order prompt groups *(Not currently supported)*
-items|object|This is an object that has a key of the order_detail_id and the value is a shopping cart line-item object.
-totals|object|Totals object
+items|object|This is an object that has a key of the order_detail_id and the value is a [shopping cart line-item object] (/mwrc/mwrc-checkout-api/wiki/Line-Item-Object).
+totals|object|[Totals object] (mwrc/mwrc-checkout-api/wiki/Totals-Object)
 related_products|array|An array of related products
 ship_to_retailer_address|object|Ship to retailer address object *(Not currently supported)*
 available_ship_to_countries|object|This is an object that has a key of the country id, the value is an object containing country abbreviation and name.
