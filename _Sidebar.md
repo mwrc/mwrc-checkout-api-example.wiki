@@ -10,5 +10,5 @@
  * [Shipping-Option] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
  * [Order-Detail] (/mwrc/mwrc-checkout-api/wiki/Order-Details-Object)
  * [Line-Item] (/mwrc/mwrc-checkout-api/wiki/Line-Item-Object)
- * [Subtotal] ()
+ * [Subtotal] (/mwrc/mwrc-checkout-api/wiki/Subtotal-Object)
  * [Order-Totals] (/mwrc/mwrc-checkout-api/wiki/Order-Totals-Object)
