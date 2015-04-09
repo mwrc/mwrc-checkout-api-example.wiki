@@ -9,3 +9,6 @@
  * [Customer-Info] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
  * [Shipping-Option] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
  * [Order-Detail] (/mwrc/mwrc-checkout-api/wiki/Order-Details-Object)
+ * [Line-Item] (/mwrc/mwrc-checkout-api/wiki/Line-Item-Object)
+ * [Subtotal] ()
+ * [Totals] ()
