@@ -22,9 +22,9 @@ unit_price|number|
 unit_price_formatted|string|
 quantity_price|number|
 quantity_price_formatted|string|
-part_number|string|
-retailer|string|
-configs|array|
+part_number|string|The products part number (alt_sku_inventory field from the MWRC system)
+retailer|string|The retailer name associated with this product in the cart.
+configs|object|An object with a key of config name and value of config value
 extra_summary|string|
 extra_cart|string|Not currently supported
 image|string|Relative path to the products image
@@ -51,7 +51,9 @@ full_sku|string|The products full_sku
     "quantity_price_formatted": "$199.95",
     "part_number": "T6322274",
     "retailer": "REI #107",
-    "configs": [],
+    "configs": "configs": {
+        "Color": "Red"
+    },
     "extra_summary": "",
     "extra_cart": "",
     "image": "/images/dyn/sitemin_file.php?table=product_images&primary=product_image_id&value=208831&field=image&filename=T6322274_thumb1.jpg",
