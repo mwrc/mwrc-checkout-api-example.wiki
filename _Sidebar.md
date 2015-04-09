@@ -7,3 +7,4 @@
  * [Address] (/mwrc/mwrc-checkout-api/wiki/Address-Object)
  * [Item] (/mwrc/mwrc-checkout-api/wiki/Item-Object)
  * [Customer-Info] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
+ * [Shipping-Option] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
