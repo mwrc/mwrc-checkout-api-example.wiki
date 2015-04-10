@@ -12,4 +12,4 @@ All API responses will be in JSON format unless there is nothing to return. If t
 
 ###API Endpoints
 * [Create Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/Create-Shopping-Cart) `http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=create`
-* [Place Order] () `http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=checkout`
+* [Place Order] (/mwrc/mwrc-checkout-api/wiki/Place-Order) `http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=checkout`
