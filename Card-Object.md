@@ -15,14 +15,9 @@ exp_yyyy|string|Credit Card Expiration year. Format: YYYY|Yes
 
 ```
 {
-    "first_name": "John",
-    "last_name": "Doe",
-    "company_name": "My Company",
-    "address1": "101 Test Ave",
-    "address2": "Suite 1",
-    "city": "Los Angeles",
-    "state": "CA",
-    "postal_code": "90230",
-    "country": "US"
+    "number": "4111111111111111",
+    "code": "123",
+    "exp_mm": "01",
+    "exp_yyyy": "2017"
 }
 ```
