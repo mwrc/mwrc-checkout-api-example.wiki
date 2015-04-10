@@ -16,10 +16,9 @@
 ####Post Attributes
 Name|Type|Description|Required
 ---|---|---|---
-email|`Object`|[email object](/mwrc/mwrc-checkout-api/wiki/Email-Object)|Yes
-phone|`Object`|[phone object](/mwrc/mwrc-checkout-api/wiki/Phone-Number-Object)|Yes
-shipping|`Object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|Yes
-items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Object)|Yes
+billing_shipping_name|`string`|Is the billing address the same as shipping address - Options: `Yes`/`No`|Yes|
+billing|`object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|No
+card|`object`|[card object](/mwrc/mwrc-checkout-api/wiki/Card-Object)|Yes
 
 ####Request Body Example
 ```javascript
