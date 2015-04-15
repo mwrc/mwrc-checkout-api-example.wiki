@@ -24,19 +24,19 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
 ```javascript
 {
     "email": {
-        "email": "dan@formula23.com"
+        "email": "johndo2@test.com"
     },
     "phone": {
         "country_code": "1",
-        "area_code": "310",
-        "number": "6004938"
+        "area_code": "555",
+        "number": "5551234"
     },
     "shipping": {
         "first_name": "Dan",
         "last_name": "Schultz",
-        "company_name": "F23, Inc.",
+        "company_name": "",
         "address1": "101 Test Ave",
-        "address2": "#807",
+        "address2": "#D",
         "city": "Culver City",
         "state": "CA",
         "postal_code": "90230",
