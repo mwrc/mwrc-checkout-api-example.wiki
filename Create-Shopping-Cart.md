@@ -248,11 +248,11 @@ customer_info|object|[Customer-Info object] (/mwrc/mwrc-checkout-api/wiki/Custom
             "number": "6004938"
         },
         "shipping_address": {
-            "first_name": "Dan",
-            "last_name": "Schultz",
-            "company_name": "F23, Inc.",
+            "first_name": "John",
+            "last_name": "Doe",
+            "company_name": "My Company",
             "address1": "101 Test Ave",
-            "address2": "#807",
+            "address2": "#B",
             "city": "Culver City",
             "state": "California",
             "state_id": "5",
