@@ -21,52 +21,7 @@ billing|`object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|N
 card|`object`|[card object](/mwrc/mwrc-checkout-api/wiki/Card-Object)|Yes
 
 ####Request Body Example
-```javascript
-{
-    "email": {
-        "email": "dan@formula23.com"
-    },
-    "phone": {
-        "country_code": "1",
-        "area_code": "310",
-        "number": "6004938"
-    },
-    "shipping": {
-        "first_name": "Dan",
-        "last_name": "Schultz",
-        "company_name": "F23, Inc.",
-        "address1": "101 Test Ave",
-        "address2": "#807",
-        "city": "Culver City",
-        "state": "CA",
-        "postal_code": "90230",
-        "country": "US"
-    },
-    "items": [
-        {
-            "product_id": 0,
-            "exact_product_id": 0,
-            "full_sku": "T6322274",
-            "quantity": 1,
-            "unit_price": 139.95,
-            "unit_price_discount": 0,
-            "price": 139.95,
-            "force_add": false
-        },
-        {
-            "product_id": 62717,
-            "exact_product_id": 355665,
-            "full_sku": "",
-            "quantity": 2,
-            "unit_price": 169.95,
-            "unit_price_discount": 99,
-            "price": 198,
-            "force_add": false
-        },
-        {...}
-    ]
-}
-```
+TBD
 
 #### Response Headers
 ````
