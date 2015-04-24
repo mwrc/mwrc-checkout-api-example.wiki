@@ -1,23 +1,27 @@
 #Card Object
 
 ####Description
-Credit Card used to complete the order
+Encrypted Credit Card string used to complete the order
 
 ####Attributes
 Name|Type|Description|Required
 ---|---|---|---
-number|string|Encrypted Credit Card Number|Yes
-cvv|string|Encrypted Credit Card CVV|Yes
-exp_mm|string|Credit Card Expiration month. Format: MM|Yes
-exp_yyyy|string|Credit Card Expiration year. Format: YYYY|Yes
+card_encrypt|string|PGP encrypted credit card Information - Review [MWRCEncrypt Library]() documentation on how to generate this encrypted data|Yes
 
 #### Example Object
 
 ```
 {
-    "number": "4111111111111111",
-    "code": "123",
-    "exp_mm": "01",
-    "exp_yyyy": "2017"
+    "card_encrypt": "-----BEGIN PGP MESSAGE-----
+Version: haneWIN JavascriptPG v2.0
+
+hMwD5i1MiTJIZNwBBgCIrP7GDf8qT/bKNRlqI5vM+SAXi3PXAIwHQtSd3sQT
+X7RDCl7LhU15M42uhlAm2RlkzOgWkagqN5C1qDPsziiWPqNqdkqZoxLiCcQZ
+5Q57qJKs3h4mcfEB3VLAA1maCzX8ntElHlo1ZF/gcIKeqhufeArbjMnX4OIO
+q55Rqf/e2iquGGcSaeID2CErefzxz/WAXlOB1wICe44j+d579nZ2H13JShiv
+0HRRk0GgGih5RP8J70Sn1t7m1HC5zChBjC6kOfvks/O99Tt3W/rHjaylvuEf
+9rkJEaiE+uz9tksCpQUQ2Fo4b0FUZCMPGaHtbWoK7ncpRwjRwUOQTQ==
+=TPC7
+-----END PGP MESSAGE-----|12"
 }
 ```
