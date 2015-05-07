@@ -17,7 +17,7 @@
 ####Post Attributes
 Name|Type|Description|Required
 ---|---|---|---
-billing_shipping_name|`string`|Is the billing address the same as shipping address - Options: `Yes`/`No`|Yes|
+billing_shipping_same|`string`|Is the billing address same as shipping address - Options: `Yes`/`No`|Yes
 billing|`object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|No
 card|`object`|[card object](/mwrc/mwrc-checkout-api/wiki/Card-Object)|Yes
 
