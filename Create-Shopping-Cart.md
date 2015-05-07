@@ -48,9 +48,6 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
             "exact_product_id": 0,
             "full_sku": "T6322274",
             "quantity": 1,
-            "unit_price": 139.95,
-            "unit_price_discount": 0,
-            "price": 139.95,
             "force_add": false
         },
         {
@@ -58,9 +55,6 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
             "exact_product_id": 355665,
             "full_sku": "",
             "quantity": 2,
-            "unit_price": 169.95,
-            "unit_price_discount": 99,
-            "price": 198,
             "force_add": false
         },
         {...}
@@ -83,7 +77,7 @@ Name|Type|Description
 success|number|status value indicating status of the request 1 or 0
 session_order_id|number|The is the MWRC order id that was created for this shopping cart. This should not be displayed to the customer until the order is completed.
 session_code|string|MWRC session code created to maintain persistence. This code should be stored locally and sent with future API requests
-secure_session_code|string|MWRC secure session code created, is required to submit the subsequent place order API request.
+secure_session_code|string|MWRC secure session code created, is required to submit the subsequent secure API requests.
 order_details|object|[Order-Details object](/mwrc/mwrc-checkout-api/wiki/Order-Details-Object) 
 shipping_options|array|An array of [Shipping-Option objects] (/mwrc/mwrc-checkout-api/wiki/Shipping-Option-Object)
 customer_info|object|[Customer-Info object] (/mwrc/mwrc-checkout-api/wiki/Customer-Info-Object)
