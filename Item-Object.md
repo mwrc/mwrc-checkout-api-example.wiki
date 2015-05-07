@@ -23,7 +23,7 @@ force_add|boolean|false|If set to true, this item will be added to the shopping 
 {
     "product_id": 0,
     "exact_product_id": 0,
-    "full_sku": "T6322274",
+    "full_sku": "XYA123-098",
     "quantity": 1,
     "force_add": false
 }
