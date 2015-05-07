@@ -10,8 +10,9 @@
 `curl https://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=checkout`
 
 ####Cookies
-`mwrc_session_code_1_1` - Required (Value returned from initial `create cart` [here]() API Request)
-`mwrc_secure_session_code` - Required (Value returned from initial `create cart` [click here]() API Request)
+`mwrc_session_code_1_1` - Required (Value returned from initial `create cart` [API Request](/mwrc/mwrc-checkout-api-example/wiki/Create-Shopping-Cart))
+
+`mwrc_secure_session_code` - Required (Value returned from initial `create cart` [API Request](/mwrc/mwrc-checkout-api-example/wiki/Create-Shopping-Cart))
 
 ####Post Attributes
 Name|Type|Description|Required
