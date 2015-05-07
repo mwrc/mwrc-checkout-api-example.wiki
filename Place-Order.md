@@ -62,4 +62,9 @@ Content-Type: application/json; charset=utf-8
 TBD
 
 #### Response JSON Body
-TBD
+```
+{
+    "success": "1",
+    "order_id": "2915685"
+}
+```
