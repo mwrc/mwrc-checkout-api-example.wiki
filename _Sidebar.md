@@ -13,4 +13,4 @@
  * [Line-Item] (/mwrc/mwrc-checkout-api/wiki/Line-Item-Object)
  * [Subtotal] (/mwrc/mwrc-checkout-api/wiki/Subtotal-Object)
  * [Order-Totals] (/mwrc/mwrc-checkout-api/wiki/Order-Totals-Object)
-* [MWRCEncrpyt Integration] (/)
+* [MWRCEncrpyt Integration] (/mwrc/mwrc-checkout-api-example/wiki/MWRCEncrypt-Integration)
