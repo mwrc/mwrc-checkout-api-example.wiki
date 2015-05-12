@@ -12,8 +12,9 @@ Include PGP Encrypt Public key generator and MWRCEncrypt library:
 
 ##Step 2 - Encrypt Card:
 
-Before the [place order]() API endpoint can be requested the credit details for the customer need to be encrypted.
+Before the [place order](https://github.com/mwrc/mwrc-checkout-api/wiki/Place-Order) API endpoint can be requested the credit details for the customer need to be encrypted.
 Below is a snippet of code illustrating how this is done.
+To see a full example form with everything put together. [Click here](https://github.com/mwrc/mwrc-checkout-api-example/blob/master/checkout.php)
 ```
 <html>
 <head>
