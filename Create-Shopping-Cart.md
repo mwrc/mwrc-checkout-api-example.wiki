@@ -30,6 +30,9 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
         "country_code": "1",
         "area_code": "555",
         "number": "5551234"
+        "extension": "123",
+        "description": "Mobile",
+        "optin": "yes"
     },
     "shipping": {
         "first_name": "Dan",
