@@ -70,7 +70,7 @@ order_id|string|New order id for successful order.
 #### Response JSON Body
 ```
 {
-    "success": "1",
+    "success": 1,
     "order_id": "2915685"
 }
 ```
