@@ -6,7 +6,7 @@
 ####Method
 `POST`
 
-####Request
+####Request (Secure)
 `curl https://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=create`
 
 ####Cookies
