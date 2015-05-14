@@ -18,7 +18,7 @@ optin|integer|Opt phone number in for communication via text messaging|`0`|No
 {
     "country_code": "1",
     "area_code": "310",
-    "number": "6004938",
+    "number": "5551234",
     "description": "Mobile",
     "optin": 1
 }
