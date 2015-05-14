@@ -24,7 +24,7 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
 ```javascript
 {
     "email": {
-        "email": "johndo2@test.com",
+        "email": "johndoe@test.com",
         "optin": 1
     },
     "phone": {
