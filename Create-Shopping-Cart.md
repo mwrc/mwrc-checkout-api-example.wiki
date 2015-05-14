@@ -24,7 +24,8 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
 ```javascript
 {
     "email": {
-        "email": "johndo2@test.com"
+        "email": "johndo2@test.com",
+        "optin": 1
     },
     "phone": {
         "country_code": "1",
@@ -32,7 +33,7 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
         "number": "5551234"
         "extension": "123",
         "description": "Mobile",
-        "optin": "yes"
+        "optin": 1
     },
     "shipping": {
         "first_name": "Dan",
