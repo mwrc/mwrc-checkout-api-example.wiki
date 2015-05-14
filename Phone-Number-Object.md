@@ -10,7 +10,7 @@ country_code|string|The phone numbers country code||Yes
 area_code|string|The phone numbers area code||Yes
 number|string|The base phone number||Yes
 description|string|Type of number. Phone, Fax, Mobile, etc.||No
-optin|string|Opt phone number in for communication via text messaging|`no`|No
+optin|integer|Opt phone number in for communication via text messaging|`0`|No
 
 #### Example Object
 
@@ -20,6 +20,6 @@ optin|string|Opt phone number in for communication via text messaging|`no`|No
     "area_code": "310",
     "number": "6004938",
     "description": "Mobile",
-    "optin": "yes"
+    "optin": 1
 }
 ```
