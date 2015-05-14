@@ -1,7 +1,7 @@
 #Shipping Option Object
 
 ####Description
-The shipping options available for a given order. These objects are returned in an array in the [create cart] () response.
+The shipping options available for a given order. These objects are returned in an array in the [create cart] (https://github.com/mwrc/mwrc-checkout-api/wiki/Create-Shopping-Cart) response.
 
 ####Attributes
 Name|Type|Description
