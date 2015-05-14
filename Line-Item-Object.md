@@ -15,7 +15,7 @@ brand_entity_id|integer|Brand id associated with this product
 licensee_entity_id|integer|Licensee id associated with this product
 retailer_entity_id|integer|Retailer id associated with this line-item
 quantity|integer|Quantity in cart for this line-item
-product_prompt_groups|object|Not supported
+product_prompt_groups|object|Not currently supported
 product_name_link|string|Product name with link to the product detail page
 unit_price|number|Unit price for this product
 unit_price_formatted|string|Unit price for this product with formatting
