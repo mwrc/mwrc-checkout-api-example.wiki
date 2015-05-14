@@ -1,70 +1,17 @@
-### Create Shopping Cart
+### View Shopping Cart
 
 ####Headers
 `Content-Type: application/json`
 
 ####Method
-`POST`
+`GET`
 
 ####Request (Secure)
-`curl https://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=create`
+`curl http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=view`
 
 ####Cookies
-`mwrc_session_code_1_1` - Optional - If a session code is not passed, then one will be created for you and returned in the response. This session code must be persisted in order to maintain the session.
+`mwrc_session_code_1_1` - Required
 
-####Post Attributes
-Name|Type|Description|Required
----|---|---|---
-email|`Object`|[email object](/mwrc/mwrc-checkout-api/wiki/Email-Object)|Yes
-phone|`Object`|[phone object](/mwrc/mwrc-checkout-api/wiki/Phone-Number-Object)|Yes
-shipping|`Object`|[address object](/mwrc/mwrc-checkout-api/wiki/Address-Object)|Yes
-items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Object)|Yes
-
-####Request Body Example
-```javascript
-{
-    "email": {
-        "email": "johndoe@test.com",
-        "optin": 1
-    },
-    "phone": {
-        "country_code": "1",
-        "area_code": "555",
-        "number": "5551234"
-        "extension": "123",
-        "description": "Mobile",
-        "optin": 1
-    },
-    "shipping": {
-        "first_name": "John",
-        "last_name": "Doe",
-        "company_name": "",
-        "address1": "101 Test Ave",
-        "address2": "#D",
-        "city": "Culver City",
-        "state": "CA",
-        "postal_code": "90230",
-        "country": "US"
-    },
-    "items": [
-        {
-            "product_id": 0,
-            "exact_product_id": 0,
-            "full_sku": "T6322274",
-            "quantity": 1,
-            "force_add": false
-        },
-        {
-            "product_id": 62717,
-            "exact_product_id": 355665,
-            "full_sku": "",
-            "quantity": 2,
-            "force_add": false
-        },
-        {...}
-    ]
-}
-```
 
 #### Response Headers
 ````
