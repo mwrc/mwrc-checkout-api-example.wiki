@@ -9,7 +9,7 @@ optin|integer|Opt-in for communication via email|`0`|No
 
 ```
 {
-    "email": "john@doe.com",
+    "email": "johndoe@test.com",
     "optin": 0
 }
 ```
