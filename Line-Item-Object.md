@@ -17,9 +17,9 @@ retailer_entity_id|integer|Retailer id associated with this line-item
 quantity|integer|Quantity in cart for this line-item
 product_prompt_groups|object|Not currently supported
 product_name_link|string|Product name with link to the product detail page
-unit_price|number|Unit price for this product
+unit_price|integer|Unit price for this product
 unit_price_formatted|string|Unit price for this product with formatting
-quantity_price|number|Total price for this line item
+quantity_price|integer|Total price for this line item
 quantity_price_formatted|string|Total price for this line item with formatting
 part_number|string|The products part number (alt_sku_inventory field from the MWRC system)
 retailer|string|The retailer name associated with this product in the cart.
