@@ -15,17 +15,18 @@ shipping|object|Address object
 ```
 {
     "email": {
-        "email": "dan@formula23.com"
+        "email": "johndoe@test.com",
+        "optin": 1
     },
     "phone": {
         "country_code": "1",
         "area_code": "310",
-        "number": "6004938"
+        "number": "5551234"
     },
     "shipping_address": {
-        "first_name": "Dan",
-        "last_name": "Schultz",
-        "company_name": "F23, Inc.",
+        "first_name": "John",
+        "last_name": "Doe",
+        "company_name": "Test Company",
         "address1": "101 Test Ave",
         "address2": "#807",
         "city": "Culver City",
