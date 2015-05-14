@@ -19,7 +19,13 @@ To see a full example form with everything put together. [Click here](https://gi
 <html>
 <head>
 
+<!-- jQuery library -->
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
+
+<!-- MWRC Encrypt Key Generator -->
 <script language="Javascript" src="https://[RETAILER-SUDOMAIN]/js/keys/create.js" type="text/javascript"></script>
+
+<!-- MWRC Encrypt library -->
 <script language="Javascript" src="https://[RETAILER-SUDOMAIN]/js/library/MWRCEncrypt.min.js" type="text/javascript"></script>
 
 <script language="Javascript" type="text/javascript">
