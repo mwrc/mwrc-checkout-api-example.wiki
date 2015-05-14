@@ -64,7 +64,7 @@ The result will be a JSON object containing the new order id.
 
 Name|Type|Description
 ---|---|---
-success|number|status value indicating status of the request 1 or 0
+success|integer|status value indicating status of the request 1 or 0
 order_id|string|New order id for successful order.
 
 #### Response JSON Body
