@@ -15,8 +15,7 @@ shipping|object|Address object
 ```
 {
     "email": {
-        "email": "johndoe@test.com",
-        "optin": 1
+        "email": "johndoe@test.com"
     },
     "phone": {
         "country_code": "1",
