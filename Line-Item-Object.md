@@ -8,13 +8,13 @@ Name|Type|Description
 ---|---|---|---
 name|string|Product name
 permalink|string|Product permalink
-product_id|number|Product id in MWRC system
-exact_product_id|number|Exact product id in MWRC system
-order_detail_id|number|Order detail id for this line-item
-brand_entity_id|number|Brand id associated with this product
-licensee_entity_id|number|Licensee id associated with this product
-retailer_entity_id|number|Retailer id associated with this line-item
-quantity|number|Quantity in cart for this line-item
+product_id|integer|Product id in MWRC system
+exact_product_id|integer|Exact product id in MWRC system
+order_detail_id|integer|Order detail id for this line-item
+brand_entity_id|integer|Brand id associated with this product
+licensee_entity_id|integer|Licensee id associated with this product
+retailer_entity_id|integer|Retailer id associated with this line-item
+quantity|integer|Quantity in cart for this line-item
 product_prompt_groups|object|Not supported
 product_name_link|string|Product name with link to the product detail page
 unit_price|number|Unit price for this product
