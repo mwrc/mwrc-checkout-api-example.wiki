@@ -15,10 +15,8 @@ secure_session_code|string|MWRC secure session code created, is required to subm
 
 ```
 {
-    "meta": {
-        "session_order_id": "2920640",
-        "session_code": "qFYfzACDpY5cZ8juFSaD",
-        "secure_session_code": "tueCPXzojAGsF2hDgnzW"
-    }
+    "session_order_id": "2920640",
+    "session_code": "qFYfzACDpY5cZ8juFSaD",
+    "secure_session_code": "tueCPXzojAGsF2hDgnzW"
 }
 ```
