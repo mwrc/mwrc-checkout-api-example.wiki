@@ -11,6 +11,8 @@ All of the functionality that you are familiar with in the MWRC checkout process
 All API responses will be in JSON format unless there is nothing to return. If that is the case, only an HTTP status code will be returned.
 
 ###API Endpoints
+* [View Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/View-Shopping-Cart)
+ * `https://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=view`
 * [Create Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/Create-Shopping-Cart) 
  * `https://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=create`
 * [Place Order] (/mwrc/mwrc-checkout-api/wiki/Place-Order) 
