@@ -15,7 +15,7 @@ related_products|array|An array of related products
 ship_to_retailer_address|object|Ship to retailer address object *(Not currently supported)*
 available_ship_to_countries|object|This is an object that has a key of the country id, the value is an object containing country abbreviation and name.
 ship_to_address_cust|object|An object containing normalized address information related to the customers shipping address
-item_quantity|number|The number of items in the shopping cart
+item_quantity|integer|The number of items in the shopping cart
 item_quantity_by_licensee|object|An object with a key of the licensee id and a value of the number of items in the  cart for that given licensee.
 remaining_orderable_qty|object|An object with a key of product_id and values of remaining quantity
 
