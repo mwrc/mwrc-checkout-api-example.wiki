@@ -1,5 +1,6 @@
 * [Introduction] (/mwrc/mwrc-checkout-api/wiki)
 * API Endpoints
+ * [View Shopping Cart] (/mwrc/mwrc-checkout-api-example/wiki/View-Shopping-Cart)
  * [Create Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/Create-Shopping-Cart)
  * [Place Order] (/mwrc/mwrc-checkout-api/wiki/Place-Order)
 * Data Objects
