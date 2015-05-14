@@ -8,11 +8,11 @@ Name|Type|Description
 ---|---|---|---
 subtotal|object|A [subtotal object](/mwrc/mwrc-checkout-api/wiki/Subtotal-Object)
 shipping|string|The total shipping amount formatted
-shipping_raw|number|The total shipping amount without formatting
+shipping_raw|integer|The total shipping amount without formatting
 tax|string|The total shipping amount formatted
-tax_raw|number|The total shipping amount without formatting
+tax_raw|integer|The total shipping amount without formatting
 grand_total|string|The order total amount formatted
-grand_total_raw|number|The order total amount without formatting
+grand_total_raw|integer|The order total amount without formatting
 
 #### Example Object
 ```
