@@ -6,7 +6,7 @@ The object contains order subtotal amounts broken down by brand and licensee.
 ####Attributes
 Name|Type|Description
 ---|---|---|---
-0|object|An object that contains
+0|object|An object that contains the grand total order amount for all brand/licensees on the order
 brand|object|An object with a key of the brand id and value is the subtotal amount for the given brand unformatted
 licensee|object|An object with a key of the licensee id and value is the subtotal amount for the given licensee unformatted
 brand_formatted|object|An object with a key of the brand id and value is the subtotal amount for the given brand formatted
