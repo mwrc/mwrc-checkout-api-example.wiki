@@ -36,8 +36,8 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
         "optin": 1
     },
     "shipping": {
-        "first_name": "Dan",
-        "last_name": "Schultz",
+        "first_name": "John",
+        "last_name": "Doe",
         "company_name": "",
         "address1": "101 Test Ave",
         "address2": "#D",
@@ -233,12 +233,12 @@ meta|object|[Meta object] (/mwrc/mwrc-checkout-api/wiki/Meta-Object)
     ],
     "customer_info": {
         "email": {
-            "email": "dan@formula23.com"
+            "email": "johndoe@test.com"
         },
         "phone": {
             "country_code": "1",
             "area_code": "310",
-            "number": "6004938"
+            "number": "5551234"
         },
         "shipping_address": {
             "first_name": "John",
