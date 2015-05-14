@@ -2,6 +2,7 @@
 
 ####Description
 Object containing customer information.
+This object structure will always only be a `response` from MWRC. Not to used for `request`.
 
 ####Attributes
 Name|Type|Description
