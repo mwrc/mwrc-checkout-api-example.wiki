@@ -6,10 +6,9 @@ Object containing customer information.
 ####Attributes
 Name|Type|Description
 ---|---|---
-email|`object`|Email object
-phone|`object`|Phone object
-shipping|`object`|Address object
-
+email|object|Email object
+phone|object|Phone object
+shipping|object|Address object
 
 #### Example Object
 
