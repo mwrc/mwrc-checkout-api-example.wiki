@@ -6,7 +6,7 @@ Encrypted Credit Card string used to complete the order
 ####Attributes
 Name|Type|Description|Required
 ---|---|---|---
-card_encrypt|string|PGP encrypted credit card Information - Review [MWRCEncrypt Library]() documentation on how to generate this encrypted data|Yes
+card_encrypt|string|PGP encrypted credit card Information - Review [MWRCEncrypt Library](https://github.com/mwrc/mwrc-checkout-api-example/wiki/MWRCEncrypt-Integration) documentation on how to generate this encrypted data|Yes
 
 #### Example Object
 
