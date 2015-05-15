@@ -10,6 +10,9 @@ All of the functionality that you are familiar with in the MWRC checkout process
 ###Format
 All API responses will be in JSON format unless there is nothing to return. If that is the case, only an HTTP status code will be returned.
 
+###Config
+There is a configuration file that can be seen here: [config.inc.php] (). Removing `devel2` from the URL endpoints will connect to the live server.
+
 ###API Endpoints
 * [View Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/View-Shopping-Cart)
  * `http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=view`
