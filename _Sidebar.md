@@ -4,6 +4,7 @@
  * [Create Shopping Cart] (/mwrc/mwrc-checkout-api/wiki/Create-Shopping-Cart)
  * [Place Order] (/mwrc/mwrc-checkout-api/wiki/Place-Order)
 * Data Objects
+ * [Error Object] (/mwrc/mwrc-checkout-api-example/wiki/Error-Object)
  * [Email] (/mwrc/mwrc-checkout-api/wiki/Email-Object)
  * [Phone-Number] (/mwrc/mwrc-checkout-api/wiki/Phone-Number-Object)
  * [Address] (/mwrc/mwrc-checkout-api/wiki/Address-Object)
