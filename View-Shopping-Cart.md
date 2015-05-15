@@ -6,11 +6,11 @@
 ####Method
 `GET`
 
-####Request (Secure)
+####Request
 `curl http://[RETAILER-SUBDOMAIN].mwrc.net/services/cart.php?action=view`
 
 ####Cookies
-`mwrc_session_code_1_1` - Required
+`mwrc_session_code_1_1` - Optional - If no session code is sent with request an empty shopping cart and new session code will be returned.
 
 
 #### Response Headers
