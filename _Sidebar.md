@@ -16,3 +16,4 @@
  * [Subtotal] (/mwrc/mwrc-checkout-api/wiki/Subtotal-Object)
  * [Order-Totals] (/mwrc/mwrc-checkout-api/wiki/Order-Totals-Object)
 * [MWRCEncrpyt Integration] (/mwrc/mwrc-checkout-api-example/wiki/MWRCEncrypt-Integration)
+* [Error Response] (/mwrc/mwrc-checkout-api-example/wiki/Error-Response)
