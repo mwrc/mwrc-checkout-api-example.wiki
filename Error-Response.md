@@ -11,8 +11,9 @@ The result will be a JSON object containing error details about the originating 
 Name|Type|Description
 ---|---|---
 success|integer|status value indicating status of the request 1 or 0
-message|object|An object with errors key that is an array of [Error objects]() 
+message|object|An object with a key of `errors` and value is an array of [Error objects]() 
 meta|object|[Meta object] (/mwrc/mwrc-checkout-api/wiki/Meta-Object)
+
 
 #### Response JSON Body
 ```javascript
