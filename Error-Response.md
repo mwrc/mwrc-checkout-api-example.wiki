@@ -12,6 +12,7 @@ Name|Type|Description
 ---|---|---
 success|integer|status value indicating status of the request 1 or 0
 message|object|An object with a key of `errors` and value is an array of [Error objects](/mwrc/mwrc-checkout-api-example/wiki/Error-Object) 
+error_type|string|Describes the type of error that occurred.<br>`Server` related error. Should not be displayed to the end-user.<br>`Process` related error. Should not be displayed to the end-user.<br>`Input` related error. Can be displayed to the end-user.
 meta|object|[Meta object] (/mwrc/mwrc-checkout-api/wiki/Meta-Object)
 
 
@@ -28,6 +29,7 @@ meta|object|[Meta object] (/mwrc/mwrc-checkout-api/wiki/Meta-Object)
             {...}
         ]
     },
+    "error_type": "Input",
     "meta": {
         "session_order_id": "2921300",
         "session_code": "jK5ZU2LUBsUKpOvese42",
