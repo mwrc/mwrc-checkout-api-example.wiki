@@ -65,14 +65,22 @@ items|`Array`|An array of [item objects](/mwrc/mwrc-checkout-api/wiki/Item-Objec
     ]
 }
 ```
+### Response
 
-#### Response Headers
+#### Response Headers - Success
 ````
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 ```
 
-#### Response
+#### Response Headers - Error
+````
+HTTP/1.1 400 Bad Request
+Content-Type: application/json; charset=utf-8
+```
+[Error Response Details] (/mwrc/mwrc-checkout-api-example/wiki/Error-Response)
+
+#### Response Body Description
 
 The result will be a JSON object containing all the current information about the order that was created.
 
