@@ -52,13 +52,22 @@ q55Rqf/e2iquGGcSaeID2CErefzxz/WAXlOB1wICe44j+d579nZ2H13JShiv
 }
 ```
 
-#### Response Headers
+### Response
+
+#### Response Headers - Success
 ````
 HTTP/1.1 200 OK
 Content-Type: application/json; charset=utf-8
 ```
 
-#### Response
+#### Response Headers - Error
+````
+HTTP/1.1 400 Bad Request
+Content-Type: application/json; charset=utf-8
+```
+[Error Response Details] (/mwrc/mwrc-checkout-api-example/wiki/Error-Response)
+
+#### Response Body Description
 
 The result will be a JSON object containing the new order id.
 
