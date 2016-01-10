@@ -10,7 +10,9 @@
 `curl https://[RETAILER-SUBDOMAIN].mwrc.net/services/shipping.php?action=save_shipping_option`
 
 ####Cookies
-`mwrc_session_code_1_1` - Optional - If a session code is not passed, then one will be created for you and returned in the response. This session code must be persisted in order to maintain the session.
+`mwrc_session_code_1_1` - Required (Value returned from initial `create cart` [API Request](/mwrc/mwrc-checkout-api-example/wiki/Create-Shopping-Cart))
+
+`mwrc_secure_session_code` - Required (Value returned from initial `create cart` [API Request](/mwrc/mwrc-checkout-api-example/wiki/Create-Shopping-Cart))
 
 ####Post Attributes
 Name|Type|Description|Required
